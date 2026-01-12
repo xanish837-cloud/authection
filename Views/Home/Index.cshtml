@@ -1,0 +1,119 @@
+﻿  @model IEnumerable<Card>  
+<main>
+        <section id="herosec">
+            <div class="herosec-container">
+                <div class="herosec-container_text">
+                    <span>Fashion Sale</span>
+                    <h1>Minimal Menz Style</h1>
+                    <p>
+                        “Consectetur adipisicing elit. Laborum fuga incidunt laboriosam voluptas iure, delectus dignissimos facilis neque
+                        nulla
+                        earum.”
+                    </p>
+                    <button>SHOP NOW</button>
+                </div>
+            </div>
+        </section>
+        <section id="images">
+            <div class="images-container">
+                <div class="images-container_card">
+                    <img src="~/assets/images/items1.jpg" alt="item">
+                    <div class="images-container_card_text">
+                        <a href="">Men's Fashion</a>
+                    </div>
+                </div>
+                <div class="images-container_card">
+                    <img src="~/assets/images/items2.jpg" alt="item">
+                    <div class="images-container_card_text">
+                        <a href="">Women's Fashion</a>
+                    </div>
+                </div>
+                <div class="images-container_card">
+                    <img src="~/assets/images/items3.jpg" alt="item">
+                    <div class="images-container_card_text">
+                        <a href="">Baby Fashion</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="trend">
+            <div class="trend-container">
+                <div class="trend-container_head">
+                    <div class="trend-container_head_h2">
+                        <h2>Trending This Week</h2>
+                    </div>
+                    <div class="trend-container_head_list">
+                        <ul>
+                            <li>Men</li>
+                            <li>Women</li>
+                            <li>Baby</li>
+                            <li>Fashion</li>
+                        </ul>
+                    </div>
+                </div>
+                <hr>
+                <div class="trend-container_cardarea">
+                @foreach (var item in Model)
+                {
+                    <div class="trend-container_cardarea_card">
+                        <img src="~/assets/images/@item.ImageURL" alt="latest">
+                        <a href="">@item.Title</a>
+                        <p>$@item.NewPrice<del>$@item.OldPrice</del></p>
+                    </div>
+                }
+            </div>
+            </div>
+        </section>
+        <section id="customer">
+            <div class="customer-container">
+                <h2>Customer Testimonial</h2>
+                <p>
+                    Everybody is different, which is why we offer styles for every body. Laborum fuga incidunt laboriosam voluptas iure,
+                    delectus dignissimos facilis neque nulla earum.
+                </p>
+                <div class="customer-container_profile">
+                    <img src="~/assets/images/founder-img.png" alt="founder">
+                    <div class="customer-container_profile_text">
+                        <span>Petey Cruiser</span>
+                        <p>Designer at Colorlib</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="blog">
+            <div class="blog-container">
+                <div class="blog-container_head">
+                    <h2>Latest News</h2>
+                </div>
+                <div class="blog-container_cardarea">
+                    <div class="blog-container_cardarea_card">
+                        <img src="~/assets/images/blog1.jpg" alt="blog">
+                        <div class="blog-container_cardarea_card_text">
+                            <span>Fashion Tips</span>
+                            <h4>What Curling Irons Are The Best Ones</h4>
+                            <p>laboriosam voluptas iure, delectus..</p>
+                            <a href="">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-container_cardarea_card">
+                        <img src="~/assets/images/blog2.jpg" alt="blog">
+                        <div class="blog-container_cardarea_card_text">
+                            <span>Fashion Tips</span>
+                            <h4>What Curling Irons Are The Best Ones</h4>
+                            <p>laboriosam voluptas iure, delectus..</p>
+                            <a href="">Read More</a>
+                        </div>
+                    </div>
+                    <div class="blog-container_cardarea_card">
+                        <img src="~/assets/images/blog3.jpg" alt="blog">
+                        <div class="blog-container_cardarea_card_text">
+                            <span>Fashion Tips</span>
+                            <h4>What Curling Irons Are The Best Ones</h4>
+                            <p>laboriosam voluptas iure, delectus..</p>
+                            <a href="">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>

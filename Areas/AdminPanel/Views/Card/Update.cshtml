@@ -1,0 +1,28 @@
+﻿@model Card
+<div class="col-md-6 grid-margin stretch-card">
+    <div class="card">
+        <div class="card-body">
+            <h4 class="card-title">Card Edit</h4>
+            <form class="forms-sample" method="post">
+                <div class="form-group">
+                    <label for="exampleInputUsername1">Image</label>
+                    <input type="text" class="form-control" id="exampleInputUsername1" placeholder="ImageURL" asp-for="ImageURL">
+                </div>
+                <div class="form-group">
+                    <label for="exampleInputUsername1">Title</label>
+                    <input type="text" class="form-control" id="exampleInputUsername1" placeholder="Title" asp-for="Title">
+                </div>
+                <div class="form-group">
+                    <label for="exampleInputUsername1">NewPrice</label>
+                    <input type="text" class="form-control" id="exampleInputUsername1" placeholder="NewPrice" asp-for="NewPrice">
+                </div>
+                <div class="form-group">
+                    <label for="exampleInputUsername1">OldPrice</label>
+                    <input type="text" class="form-control" id="exampleInputUsername1" placeholder="OldPrice" asp-for="OldPrice">
+                </div>
+                <button type="submit" class="btn btn-primary me-2" asp-controller="Card" asp-action="Update" asp-route-id="@Model.Id">Update</button>
+                <button class="btn btn-light" asp-controller="Card" asp-action="Index">Cancel</button>
+            </form>
+        </div>
+    </div>
+</div>
